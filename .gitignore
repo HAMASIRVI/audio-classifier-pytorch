@@ -1,0 +1,11 @@
+# Ignore the dataset folder
+cats_and_dogs/
+
+# Ignore Python's cache
+__pycache__/
+
+# Ignore saved models
+*.pth
+
+# Ignore downloaded zip files
+*.zip
